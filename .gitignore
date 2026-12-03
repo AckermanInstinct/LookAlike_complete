@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+storage/*.db
+storage/*.sqlite
+storage/*.sqlite3
+storage/screenshots/
